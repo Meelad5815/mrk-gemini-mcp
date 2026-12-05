@@ -1,0 +1,6 @@
+{
+  "name": "GitHub MCP Connector",
+  "description": "Streamable HTTP Model Context Protocol (MCP) server and developer console connecting Gemini directly to GitHub repositories, code, issues, and pull requests.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
